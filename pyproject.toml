@@ -1,0 +1,20 @@
+[project]
+name = "bilingual-rag-assistant"
+version = "0.1.0"
+description = "Bilingual (Arabic/English) RAG document assistant — Claude + Voyage AI + Qdrant, orchestrated with Inngest."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "anthropic>=0.40.0",
+    "fastapi>=0.141.1",
+    "inngest>=0.5.19",
+    "llama-index-core>=0.14.24",
+    "llama-index-readers-file>=0.6.0",
+    "pypdf>=6.16.2",
+    "python-dotenv>=1.2.3",
+    "qdrant-client>=1.19.0",
+    "requests>=2.34.2",
+    "streamlit>=1.62.0",
+    "uvicorn>=0.52.4",
+    "voyageai>=0.3.0",
+]
